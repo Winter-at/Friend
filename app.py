@@ -11,8 +11,8 @@ from streamlit_geolocation import streamlit_geolocation
 
 st.set_page_config(page_title="活動旅行中心",page_icon="✈️",layout="wide")
 DEMO = [
-    {"id": "D001", "title": "聞香起舞", "category": "美食", "date": "2099-12-20", "time": "18:30", "place": "台中車站附近", "address": "台中市示範地址", "lat": 24.1368, "lng": 120.6850, "capacity": 5, "joined": 2, "host": "小雪"},
-    {"id": "D002", "title": "觀音登山行", "category": "運動", "date": "2099-12-23", "time": "09:00", "place": "烏石坑橋附近", "address": "台中市示範地址", "lat": 24.2785, "lng": 120.9265, "capacity": 6, "joined": 3, "host": "阿建"},
+    {"id": "D001", "title": "聞香起舞", "category": "美食", "date": "2026-12-20", "time": "18:30", "place": "靜宜夜市門口", "address": "433臺中市沙鹿區晉江里靜宜大學附近號", "lat": 24.2274, "lng": 120.5761, "capacity": 5, "joined": 2, "host": "小雪"},
+    {"id": "D002", "title": "觀音登山行", "category": "運動", "date": "2026-12-23", "time": "09:00", "place": "烏石坑烏寶宮", "address": "424臺中市和平區自由里東崎路2段烏石巷1號", "lat": 24.2958, "lng": 120.9285, "capacity": 6, "joined": 3, "host": "阿建"},
 ]
 MAP_START = [24.2269, 120.5800]
 
