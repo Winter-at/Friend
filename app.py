@@ -176,12 +176,6 @@ with left:
 
 with right:
     st.header("在地圖選活動地點")
-    if st.session_state.picked:
-    if st.button("取消選點", key="btn_clear_pick"):
-        st.session_state.picked = False
-        st.session_state.handled_click = None
-        st.session_state.map_key_id += 1
-        st.rerun()
     st.caption("地圖初始顯示靜宜大學；點地圖選點後，活動才會取得座標。地圖來源：© OpenStreetMap contributors。")
     st.markdown("**或手動輸入座標定位地圖**")
     c_lat, c_lng, c_btn = st.columns([1.2, 1.2, 1])
@@ -211,6 +205,12 @@ with right:
                 st.session_state.map_center = [float(manual_lat), float(manual_lng)]
                 st.session_state.picked = True
                 st.session_state.handled_click = (round(float(manual_lat), 7), round(float(manual_lng), 7))
+                st.session_state.map_key_id += 1
+                st.rerun()
+        if st.session_state.picked:
+            if st.button("取消選點", key="btn_clear_pick"):
+                st.session_state.picked = False
+                st.session_state.handled_click = None
                 st.session_state.map_key_id += 1
                 st.rerun()
     map_obj = folium.Map(location=st.session_state.map_center, zoom_start=st.session_state.map_zoom, tiles="OpenStreetMap", control_scale=True)
