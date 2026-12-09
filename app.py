@@ -84,7 +84,6 @@ def show_flash_message():
 
 
 st.title("✈️活動旅行中心")
-st.caption("第二階段：瀏覽器定位、OpenStreetMap 點選、直線距離；未使用 Google Maps API Key。")
 st.info("GAS 試算表雲端資料" if URL else "示範資料模式（只存在目前程式執行記憶體）")
 show_flash_message()
 with st.sidebar:
