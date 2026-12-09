@@ -164,7 +164,7 @@ with left:
                             for row in st.session_state.demo_joins
                         )
                         if already_joined:
-                            raise ValueError("這個暱稱已報名（主揪也已占用一個名額）")
+                            raise ValueError("這個暱稱已報名（主揪也占用一個名額）")
                         if target["joined"] >= target["capacity"]:
                             raise ValueError("活動已額滿")
                         target["joined"] += 1
