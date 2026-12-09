@@ -137,7 +137,7 @@ with left:
         with st.container(border=True):
             st.subheader(item.get("title", "未命名活動"))
             st.write(f"{item.get('category', '')}｜{item.get('date', '')} {item.get('time', '')}")
-            st.write(f"📍 {item.get('place', '')}｜{item.get('address', '')}")
+            st.write(f" {item.get('place', '')}｜{item.get('address', '')}")
             st.write(f"主揪：{item.get('host', '')}　名額：{item.get('joined', 0)} / {item.get('capacity', 0)}")
             dist = item.get("distance")
             st.metric("直線距離", f"{dist:.1f} 公里" if dist is not None else "尚無座標或尚未定位")
