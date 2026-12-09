@@ -177,29 +177,29 @@ with left:
 with right:
     st.header("在地圖選活動地點")
     st.caption("地圖初始顯示靜宜大學；點地圖選點後，活動才會取得座標。地圖來源：© OpenStreetMap contributors。")
-        st.markdown("**或手動輸入座標定位地圖**")
-        c_lat, c_lng, c_btn = st.columns([1.2, 1.2, 1])
-        with c_lat:
-            manual_lat = st.number_input(
-                "定位緯度",
-                min_value=-90.0,
-                max_value=90.0,
-                value=float(st.session_state.pick_lat),
-                format="%.5f",
-                key="manual_map_lat",
-            )
-        with c_lng:
-            manual_lng = st.number_input(
-                "定位經度",
-                min_value=-180.0,
-                max_value=180.0,
-                value=float(st.session_state.pick_lng),
-                format="%.5f",
-                key="manual_map_lng",
-            )
-        with c_btn:
-            st.write("")  # 對齊按鈕高度
-            if st.button("定位到座標", key="btn_locate_coord"):
+    st.markdown("**或手動輸入座標定位地圖**")
+    c_lat, c_lng, c_btn = st.columns([1.2, 1.2, 1])
+    with c_lat:
+        manual_lat = st.number_input(
+            "定位緯度",
+            min_value=-90.0,
+            max_value=90.0,
+            value=float(st.session_state.pick_lat),
+            format="%.5f",
+            key="manual_map_lat",
+        )
+    with c_lng:
+        manual_lng = st.number_input(
+            "定位經度",
+            min_value=-180.0,
+            max_value=180.0,
+            value=float(st.session_state.pick_lng),
+            format="%.5f",
+            key="manual_map_lng",
+        )
+    with c_btn:
+        st.write("")  # 對齊按鈕高度
+        if st.button("定位到座標", key="btn_locate_coord"):
                 st.session_state.pick_lat = float(manual_lat)
                 st.session_state.pick_lng = float(manual_lng)
                 st.session_state.map_center = [float(manual_lat), float(manual_lng)]
