@@ -176,6 +176,12 @@ with left:
 
 with right:
     st.header("在地圖選活動地點")
+    if st.session_state.picked:
+    if st.button("取消選點", key="btn_clear_pick"):
+        st.session_state.picked = False
+        st.session_state.handled_click = None
+        st.session_state.map_key_id += 1
+        st.rerun()
     st.caption("地圖初始顯示靜宜大學；點地圖選點後，活動才會取得座標。地圖來源：© OpenStreetMap contributors。")
     st.markdown("**或手動輸入座標定位地圖**")
     c_lat, c_lng, c_btn = st.columns([1.2, 1.2, 1])
