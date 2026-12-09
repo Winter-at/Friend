@@ -10,10 +10,10 @@ import streamlit as st
 from streamlit_folium import st_folium
 from streamlit_geolocation import streamlit_geolocation
 
-st.set_page_config(page_title="附近揪團", page_icon="📍", layout="wide")
+st.set_page_config(page_title="活動旅行中心",page_icon="✈️",layout="wide")
 DEMO = [
-    {"id": "D001", "title": "下課一起吃飯", "category": "美食", "date": "2099-12-20", "time": "18:30", "place": "台中車站附近", "address": "台中市示範地址", "lat": 24.1368, "lng": 120.6850, "capacity": 5, "joined": 1, "host": "小安"},
-    {"id": "D002", "title": "週末桌遊團", "category": "桌遊", "date": "2099-12-21", "time": "14:00", "place": "草悟道附近", "address": "台中市示範地址", "lat": 24.1500, "lng": 120.6630, "capacity": 6, "joined": 1, "host": "阿哲"},
+    {"id": "D001", "title": "聞香起舞", "category": "美食", "date": "2099-12-20", "time": "18:30", "place": "台中車站附近", "address": "台中市示範地址", "lat": 24.1368, "lng": 120.6850, "capacity": 5, "joined": 2, "host": "小雪"},
+    {"id": "D002", "title": "週末桌遊團", "category": "桌遊", "date": "2099-12-21", "time": "14:00", "place": "草悟道附近", "address": "台中市示範地址", "lat": 24.1500, "lng": 120.6630, "capacity": 6, "joined": 3, "host": "阿建"},
 ]
 MAP_START = [24.1368, 120.6850]
 
