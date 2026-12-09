@@ -14,7 +14,7 @@ DEMO = [
     {"id": "D001", "title": "聞香起舞", "category": "美食", "date": "2099-12-20", "time": "18:30", "place": "台中車站附近", "address": "台中市示範地址", "lat": 24.1368, "lng": 120.6850, "capacity": 5, "joined": 2, "host": "小雪"},
     {"id": "D002", "title": "觀音登山行", "category": "運動", "date": "2099-12-23", "time": "09:00", "place": "烏石坑橋附近", "address": "台中市示範地址", "lat": 24.2785, "lng": 120.9265, "capacity": 6, "joined": 3, "host": "阿建"},
 ]
-MAP_START = [24.1368, 120.6850]
+MAP_START = [24.2269, 120.5800]
 
 
 def secret(name):
