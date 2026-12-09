@@ -177,7 +177,7 @@ with left:
 
 with right:
     st.header("在地圖選活動地點")
-    st.caption("地圖初始顯示台中車站附近；點地圖選點後，活動才會取得座標。地圖來源：© OpenStreetMap contributors。")
+    st.caption("地圖初始顯示靜宜大學；點地圖選點後，活動才會取得座標。地圖來源：© OpenStreetMap contributors。")
     map_obj = folium.Map(location=st.session_state.map_center, zoom_start=st.session_state.map_zoom, tiles="OpenStreetMap", control_scale=True)
     if st.session_state.picked:
         selected = [float(st.session_state.pick_lat), float(st.session_state.pick_lng)]
